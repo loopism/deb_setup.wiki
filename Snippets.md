@@ -8,3 +8,12 @@ Add basic packages
 
     aptitude update
     aptitude install -y $LIST_OF_APPS
+
+Or better?
+
+    apt-get update
+
+    for package in LIST_OF_APPS
+    do
+        apt-get install -qq --print-uris $package >> script.log 2>>script_error.log
+    done
