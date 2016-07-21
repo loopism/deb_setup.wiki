@@ -1,0 +1,7 @@
+Welcome to the deb_setup wiki!
+
+So far the wiki is to hold thoughts, snippets etc
+
+[[Thoughts]]  
+
+[[Snippets]]  
